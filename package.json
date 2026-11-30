@@ -1,0 +1,32 @@
+{
+  "name": "dsh-what",
+  "version": "1.0.0",
+  "description": "你画我猜模式：啊？我竟然能听懂！只允许 AI 使用表情包（Emoji）与标点符号进行回复。",
+  "license": "SEE LICENSE IN LICENSE",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "presets",
+    "assets",
+    "locale",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": [
+        "./cordis.patch.yml",
+        "./presets/what.patch.yml"
+      ]
+    }
+  },
+  "engines": {
+    "node": ">=22.16.0"
+  }
+}
