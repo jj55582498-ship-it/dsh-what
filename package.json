@@ -1,5 +1,5 @@
 {
-  "name": "dsh-what",
+  "name": "@jj55582498/dsh-what",
   "version": "1.0.0",
   "description": "你画我猜模式：啊？我竟然能听懂！只允许 AI 使用表情包（Emoji）与标点符号进行回复。",
   "license": "SEE LICENSE IN LICENSE",
